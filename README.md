@@ -1,0 +1,2 @@
+# TradeScope
+open source trading 
